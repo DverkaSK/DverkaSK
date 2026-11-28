@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Bleed — Slip; Bleed — Cynical; Lead Horizon — Totally Spies; chrome.fm — Like Waves; Halou — Honeythief" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Bleed — Slip; Bring Me The Horizon — Can You Feel My Heart; Vinnie Dixie — Cyberpunk 2077; VIOLENT VIRA — Saccharine; Darke Complex — Void" /></picture></a>
 </p>
 <!-- playlist:end -->
 
