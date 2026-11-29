@@ -1,13 +1,9 @@
 {
- "updated": "2026-11-28T19:38:16Z",
+ "updated": "2026-11-29T06:01:21Z",
  "week": {
-  "ai_lines": 10795,
-  "human_lines": 5324,
+  "ai_lines": 13946,
+  "human_lines": 5759,
   "days": [
-   {
-    "date": "2026-11-22",
-    "seconds": 30849
-   },
    {
     "date": "2026-11-23",
     "seconds": 37809
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-11-28",
-    "seconds": 29725
+    "seconds": 34957
+   },
+   {
+    "date": "2026-11-29",
+    "seconds": 20157
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8397348,
-  "daily_average": 8657,
+  "total_seconds": 8402631,
+  "daily_average": 8654,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6361714
+    "seconds": 6361909
    },
    {
     "name": "SQL",
@@ -49,27 +49,27 @@
    },
    {
     "name": "YAML",
-    "seconds": 406123
+    "seconds": 406162
    },
    {
     "name": "XML",
-    "seconds": 130850
+    "seconds": 130894
    },
    {
     "name": "Markdown",
-    "seconds": 125271
+    "seconds": 125902
    },
    {
     "name": "Groovy",
-    "seconds": 111779
+    "seconds": 111782
    },
    {
     "name": "JSON",
-    "seconds": 106801
+    "seconds": 107276
    },
    {
     "name": "Python",
-    "seconds": 84788
+    "seconds": 85131
    },
    {
     "name": "Kotlin",
@@ -85,11 +85,11 @@
    },
    {
     "name": "HTML",
-    "seconds": 51608
+    "seconds": 51691
    },
    {
     "name": "TypeScript",
-    "seconds": 37751
+    "seconds": 39211
    },
    {
     "name": "C++",
@@ -105,7 +105,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 17959
+    "seconds": 18117
    },
    {
     "name": "Java Properties",
@@ -117,11 +117,11 @@
    },
    {
     "name": "Bash",
-    "seconds": 8051
+    "seconds": 8100
    },
    {
     "name": "CSS",
-    "seconds": 6193
+    "seconds": 6347
    },
    {
     "name": "Smali",
@@ -164,12 +164,12 @@
     "seconds": 1225
    },
    {
-    "name": "CLASS",
-    "seconds": 1126
+    "name": "Git Config",
+    "seconds": 1132
    },
    {
-    "name": "Git Config",
-    "seconds": 1125
+    "name": "CLASS",
+    "seconds": 1126
    },
    {
     "name": "Dockerfile",
@@ -236,12 +236,12 @@
     "seconds": 240
    },
    {
-    "name": "Spring Boot Imports",
-    "seconds": 192
+    "name": "CSV",
+    "seconds": 218
    },
    {
-    "name": "CSV",
-    "seconds": 191
+    "name": "Spring Boot Imports",
+    "seconds": 192
    },
    {
     "name": "CSV/TSV",
@@ -295,11 +295,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1234018
+    "seconds": 1255909
    },
    {
     "name": "Warp",
-    "seconds": 352980
+    "seconds": 356267
    },
    {
     "name": "GoLand",
@@ -329,7 +329,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 75683
+    "lines": 78933
    },
    {
     "name": "Claude",
@@ -342,6 +342,10 @@
    {
     "name": "GPT",
     "lines": 23061
+   },
+   {
+    "name": "Fable",
+    "lines": 1942
    },
    {
     "name": "Gemini",
