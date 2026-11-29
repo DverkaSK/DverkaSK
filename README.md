@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Slaughter to Prevail — Viking; Thirty Seconds to Mars — Edge Of The Earth; chrome.fm — Daystar; Lead Horizon — Totally Spies; VIOLENT VIRA — Saccharine" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Bleed — Slip; VIOLENT VIRA — Saccharine; Bleed — Fixate; Bleed — Through The Cylinder; t.A.T.u. — Нас не догонят" /></picture></a>
 </p>
 <!-- playlist:end -->
 

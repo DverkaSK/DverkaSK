@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T06:01:21Z",
+ "updated": "2026-11-29T20:00:23Z",
  "week": {
-  "ai_lines": 13946,
-  "human_lines": 5759,
+  "ai_lines": 15820,
+  "human_lines": 6058,
   "days": [
    {
     "date": "2026-11-23",
@@ -30,7 +30,7 @@
    },
    {
     "date": "2026-11-29",
-    "seconds": 20157
+    "seconds": 43974
    }
   ]
  },
