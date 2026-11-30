@@ -1,13 +1,9 @@
 {
- "updated": "2026-11-29T20:00:23Z",
+ "updated": "2026-11-30T06:42:04Z",
  "week": {
-  "ai_lines": 15820,
-  "human_lines": 6058,
+  "ai_lines": 16098,
+  "human_lines": 5798,
   "days": [
-   {
-    "date": "2026-11-23",
-    "seconds": 37809
-   },
    {
     "date": "2026-11-24",
     "seconds": 42557
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-11-29",
-    "seconds": 43974
+    "seconds": 47573
+   },
+   {
+    "date": "2026-11-30",
+    "seconds": 8322
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8402631,
-  "daily_average": 8654,
+  "total_seconds": 8414702,
+  "daily_average": 8657,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6361909
+    "seconds": 6362111
    },
    {
     "name": "SQL",
@@ -49,15 +49,15 @@
    },
    {
     "name": "YAML",
-    "seconds": 406162
+    "seconds": 406181
    },
    {
     "name": "XML",
-    "seconds": 130894
+    "seconds": 130913
    },
    {
     "name": "Markdown",
-    "seconds": 125902
+    "seconds": 126685
    },
    {
     "name": "Groovy",
@@ -65,11 +65,11 @@
    },
    {
     "name": "JSON",
-    "seconds": 107276
+    "seconds": 108517
    },
    {
     "name": "Python",
-    "seconds": 85131
+    "seconds": 85603
    },
    {
     "name": "Kotlin",
@@ -85,11 +85,11 @@
    },
    {
     "name": "HTML",
-    "seconds": 51691
+    "seconds": 51769
    },
    {
     "name": "TypeScript",
-    "seconds": 39211
+    "seconds": 42502
    },
    {
     "name": "C++",
@@ -100,12 +100,12 @@
     "seconds": 28156
    },
    {
-    "name": "Docker",
-    "seconds": 18296
+    "name": "JavaScript",
+    "seconds": 18352
    },
    {
-    "name": "JavaScript",
-    "seconds": 18117
+    "name": "Docker",
+    "seconds": 18296
    },
    {
     "name": "Java Properties",
@@ -117,11 +117,11 @@
    },
    {
     "name": "Bash",
-    "seconds": 8100
+    "seconds": 8158
    },
    {
     "name": "CSS",
-    "seconds": 6347
+    "seconds": 7665
    },
    {
     "name": "Smali",
@@ -129,7 +129,7 @@
    },
    {
     "name": "TOML",
-    "seconds": 4554
+    "seconds": 4572
    },
    {
     "name": "C#",
@@ -165,7 +165,7 @@
    },
    {
     "name": "Git Config",
-    "seconds": 1132
+    "seconds": 1140
    },
    {
     "name": "CLASS",
@@ -224,16 +224,16 @@
     "seconds": 311
    },
    {
+    "name": "V shell",
+    "seconds": 254
+   },
+   {
     "name": "VB.NET",
     "seconds": 252
    },
    {
     "name": "Lua",
     "seconds": 243
-   },
-   {
-    "name": "V shell",
-    "seconds": 240
    },
    {
     "name": "CSV",
@@ -295,11 +295,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1255909
+    "seconds": 1286709
    },
    {
     "name": "Warp",
-    "seconds": 356267
+    "seconds": 361216
    },
    {
     "name": "GoLand",
@@ -329,7 +329,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 78933
+    "lines": 84742
    },
    {
     "name": "Claude",
@@ -345,7 +345,7 @@
    },
    {
     "name": "Fable",
-    "lines": 1942
+    "lines": 2101
    },
    {
     "name": "Gemini",
