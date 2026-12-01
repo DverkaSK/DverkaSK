@@ -1,13 +1,9 @@
 {
- "updated": "2026-11-30T06:42:04Z",
+ "updated": "2026-12-01T01:17:42Z",
  "week": {
-  "ai_lines": 16098,
-  "human_lines": 5798,
+  "ai_lines": 14097,
+  "human_lines": 5828,
   "days": [
-   {
-    "date": "2026-11-24",
-    "seconds": 42557
-   },
    {
     "date": "2026-11-25",
     "seconds": 8000
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-11-30",
-    "seconds": 8322
+    "seconds": 43851
+   },
+   {
+    "date": "2026-12-01",
+    "seconds": 2634
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8414702,
-  "daily_average": 8657,
+  "total_seconds": 8421080,
+  "daily_average": 8655,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6362111
+    "seconds": 6362351
    },
    {
     "name": "SQL",
@@ -49,27 +49,27 @@
    },
    {
     "name": "YAML",
-    "seconds": 406181
+    "seconds": 406183
    },
    {
     "name": "XML",
-    "seconds": 130913
+    "seconds": 131109
    },
    {
     "name": "Markdown",
-    "seconds": 126685
+    "seconds": 127830
    },
    {
     "name": "Groovy",
-    "seconds": 111782
+    "seconds": 111817
    },
    {
     "name": "JSON",
-    "seconds": 108517
+    "seconds": 108705
    },
    {
     "name": "Python",
-    "seconds": 85603
+    "seconds": 86456
    },
    {
     "name": "Kotlin",
@@ -89,7 +89,7 @@
    },
    {
     "name": "TypeScript",
-    "seconds": 42502
+    "seconds": 42746
    },
    {
     "name": "C++",
@@ -109,7 +109,7 @@
    },
    {
     "name": "Java Properties",
-    "seconds": 15109
+    "seconds": 15508
    },
    {
     "name": "Properties",
@@ -117,7 +117,7 @@
    },
    {
     "name": "Bash",
-    "seconds": 8158
+    "seconds": 8387
    },
    {
     "name": "CSS",
@@ -160,12 +160,12 @@
     "seconds": 1556
    },
    {
-    "name": "Batchfile",
-    "seconds": 1225
+    "name": "Git Config",
+    "seconds": 1228
    },
    {
-    "name": "Git Config",
-    "seconds": 1140
+    "name": "Batchfile",
+    "seconds": 1225
    },
    {
     "name": "CLASS",
@@ -186,6 +186,10 @@
    {
     "name": "HCL",
     "seconds": 895
+   },
+   {
+    "name": "V shell",
+    "seconds": 734
    },
    {
     "name": "Mustache",
@@ -222,10 +226,6 @@
    {
     "name": ".env file",
     "seconds": 311
-   },
-   {
-    "name": "V shell",
-    "seconds": 254
    },
    {
     "name": "VB.NET",
@@ -295,11 +295,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1286709
+    "seconds": 1303615
    },
    {
     "name": "Warp",
-    "seconds": 361216
+    "seconds": 366505
    },
    {
     "name": "GoLand",
@@ -329,7 +329,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 84742
+    "lines": 86697
    },
    {
     "name": "Claude",

@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: VIOLENT VIRA — I Don't Care; Порнофильмы — Прости. Прощай. Привет; Slaughter to Prevail — Viking; Nirvana — Smells Like Teen Spirit; Грибы, Sимптом — Копы" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Halou — Honeythief; Bleed — Fixate; Slaughter to Prevail — Viking; David Bowie — The Man Who Sold the World; t.A.T.u. — Нас не догонят" /></picture></a>
 </p>
 <!-- playlist:end -->
 
