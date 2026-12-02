@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-01T01:17:42Z",
+ "updated": "2026-12-02T01:27:35Z",
  "week": {
-  "ai_lines": 14097,
-  "human_lines": 5828,
+  "ai_lines": 14592,
+  "human_lines": 5850,
   "days": [
-   {
-    "date": "2026-11-25",
-    "seconds": 8000
-   },
    {
     "date": "2026-11-26",
     "seconds": 23872
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-12-01",
-    "seconds": 2634
+    "seconds": 30743
+   },
+   {
+    "date": "2026-12-02",
+    "seconds": 0
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8421080,
-  "daily_average": 8655,
+  "total_seconds": 8422910,
+  "daily_average": 8648,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6362351
+    "seconds": 6362862
    },
    {
     "name": "SQL",
@@ -49,7 +49,7 @@
    },
    {
     "name": "YAML",
-    "seconds": 406183
+    "seconds": 406193
    },
    {
     "name": "XML",
@@ -57,7 +57,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 127830
+    "seconds": 128816
    },
    {
     "name": "Groovy",
@@ -65,11 +65,11 @@
    },
    {
     "name": "JSON",
-    "seconds": 108705
+    "seconds": 108711
    },
    {
     "name": "Python",
-    "seconds": 86456
+    "seconds": 86471
    },
    {
     "name": "Kotlin",
@@ -85,7 +85,7 @@
    },
    {
     "name": "HTML",
-    "seconds": 51769
+    "seconds": 51825
    },
    {
     "name": "TypeScript",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 18352
+    "seconds": 18407
    },
    {
     "name": "Docker",
@@ -129,7 +129,7 @@
    },
    {
     "name": "TOML",
-    "seconds": 4572
+    "seconds": 4580
    },
    {
     "name": "C#",
@@ -137,7 +137,7 @@
    },
    {
     "name": "PowerShell",
-    "seconds": 3902
+    "seconds": 3904
    },
    {
     "name": "Nginx configuration file",
@@ -295,11 +295,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1303615
+    "seconds": 1311096
    },
    {
     "name": "Warp",
-    "seconds": 366505
+    "seconds": 370243
    },
    {
     "name": "GoLand",
@@ -329,7 +329,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 86697
+    "lines": 87192
    },
    {
     "name": "Claude",
