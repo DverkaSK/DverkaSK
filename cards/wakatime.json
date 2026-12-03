@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-02T01:27:35Z",
+ "updated": "2026-12-03T06:27:52Z",
  "week": {
-  "ai_lines": 14592,
-  "human_lines": 5850,
+  "ai_lines": 16160,
+  "human_lines": 5743,
   "days": [
-   {
-    "date": "2026-11-26",
-    "seconds": 23872
-   },
    {
     "date": "2026-11-27",
     "seconds": 32836
@@ -26,22 +22,26 @@
    },
    {
     "date": "2026-12-01",
-    "seconds": 30743
+    "seconds": 30848
    },
    {
     "date": "2026-12-02",
-    "seconds": 0
+    "seconds": 10171
+   },
+   {
+    "date": "2026-12-03",
+    "seconds": 3840
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8422910,
-  "daily_average": 8648,
+  "total_seconds": 8424222,
+  "daily_average": 8640,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6362862
+    "seconds": 6363157
    },
    {
     "name": "SQL",
@@ -49,19 +49,19 @@
    },
    {
     "name": "YAML",
-    "seconds": 406193
+    "seconds": 406200
    },
    {
     "name": "XML",
-    "seconds": 131109
+    "seconds": 131138
    },
    {
     "name": "Markdown",
-    "seconds": 128816
+    "seconds": 128824
    },
    {
     "name": "Groovy",
-    "seconds": 111817
+    "seconds": 111819
    },
    {
     "name": "JSON",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Python",
-    "seconds": 86471
+    "seconds": 86702
    },
    {
     "name": "Kotlin",
@@ -117,7 +117,7 @@
    },
    {
     "name": "Bash",
-    "seconds": 8387
+    "seconds": 8394
    },
    {
     "name": "CSS",
@@ -295,11 +295,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1311096
+    "seconds": 1314684
    },
    {
     "name": "Warp",
-    "seconds": 370243
+    "seconds": 370898
    },
    {
     "name": "GoLand",
@@ -345,7 +345,7 @@
    },
    {
     "name": "Fable",
-    "lines": 2101
+    "lines": 2952
    },
    {
     "name": "Gemini",
