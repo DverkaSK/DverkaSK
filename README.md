@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Darke Complex — Void; t.A.T.u. — Я сошла с ума; The Birthday Massacre — Red Stars; pyrokinesis — Сахарная вата; Slaughter to Prevail — Viking" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Another Day's Armor — Fallen For; chrome.fm — Like Waves; Bleed — Fixate; t.A.T.u. — Нас не догонят; Nirvana — Smells Like Teen Spirit" /></picture></a>
 </p>
 <!-- playlist:end -->
 
