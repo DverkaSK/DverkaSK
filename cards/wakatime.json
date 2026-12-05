@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-04T20:25:24Z",
+ "updated": "2026-12-05T06:27:42Z",
  "week": {
-  "ai_lines": 23749,
-  "human_lines": 4784,
+  "ai_lines": 18557,
+  "human_lines": 1878,
   "days": [
-   {
-    "date": "2026-11-28",
-    "seconds": 34957
-   },
    {
     "date": "2026-11-29",
     "seconds": 47573
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-12-04",
-    "seconds": 14806
+    "seconds": 15582
+   },
+   {
+    "date": "2026-12-05",
+    "seconds": 1126
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8431093,
-  "daily_average": 8638,
+  "total_seconds": 8433637,
+  "daily_average": 8632,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6363957
+    "seconds": 6364020
    },
    {
     "name": "SQL",
@@ -53,11 +53,11 @@
    },
    {
     "name": "XML",
-    "seconds": 131262
+    "seconds": 131276
    },
    {
     "name": "Markdown",
-    "seconds": 129531
+    "seconds": 129544
    },
    {
     "name": "Groovy",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Python",
-    "seconds": 87658
+    "seconds": 87874
    },
    {
     "name": "Kotlin",
@@ -89,7 +89,7 @@
    },
    {
     "name": "TypeScript",
-    "seconds": 43392
+    "seconds": 43900
    },
    {
     "name": "C++",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 19182
+    "seconds": 20111
    },
    {
     "name": "Docker",
@@ -121,7 +121,7 @@
    },
    {
     "name": "CSS",
-    "seconds": 7750
+    "seconds": 7755
    },
    {
     "name": "Smali",
@@ -197,7 +197,7 @@
    },
    {
     "name": "GLSL",
-    "seconds": 527
+    "seconds": 551
    },
    {
     "name": "pack.mcmeta JSON",
@@ -299,11 +299,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1338716
+    "seconds": 1350478
    },
    {
     "name": "Warp",
-    "seconds": 375600
+    "seconds": 377097
    },
    {
     "name": "GoLand",
@@ -349,7 +349,7 @@
    },
    {
     "name": "Fable",
-    "lines": 7691
+    "lines": 10423
    },
    {
     "name": "Gemini",

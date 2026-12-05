@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Another Day's Armor — Fallen For; chrome.fm — Like Waves; Bleed — Fixate; t.A.T.u. — Нас не догонят; Nirvana — Smells Like Teen Spirit" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Slaughter to Prevail — Viking; mzlff, STED.D — однополярности; Lead Horizon — Totally Spies; t.A.T.u. — Я сошла с ума; pyrokinesis — Девочка из Кони-Айленд" /></picture></a>
 </p>
 <!-- playlist:end -->
 
