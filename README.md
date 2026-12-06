@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: The Birthday Massacre — Red Stars; Земфира — ромашки; Darke Complex — Void; mzlff, STED.D — однополярности; Bleed — Through The Cylinder" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: t.A.T.u. — Я сошла с ума; t.A.T.u. — Нас не догонят; Земфира — П.М.М.Л.; Lead Horizon — Afterlife; Порнофильмы — Прости. Прощай. Привет" /></picture></a>
 </p>
 <!-- playlist:end -->
 
