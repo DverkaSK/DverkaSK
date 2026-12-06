@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-05T19:57:52Z",
+ "updated": "2026-12-06T06:13:37Z",
  "week": {
-  "ai_lines": 18557,
-  "human_lines": 1878,
+  "ai_lines": 12595,
+  "human_lines": 1144,
   "days": [
-   {
-    "date": "2026-11-29",
-    "seconds": 47573
-   },
    {
     "date": "2026-11-30",
     "seconds": 43851
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-05",
-    "seconds": 25859
+    "seconds": 27107
+   },
+   {
+    "date": "2026-12-06",
+    "seconds": 8304
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8433637,
-  "daily_average": 8632,
+  "total_seconds": 8434030,
+  "daily_average": 8624,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -57,7 +57,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 129544
+    "seconds": 129936
    },
    {
     "name": "Groovy",
@@ -299,11 +299,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1350478
+    "seconds": 1351711
    },
    {
     "name": "Warp",
-    "seconds": 377097
+    "seconds": 377975
    },
    {
     "name": "GoLand",
@@ -333,7 +333,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 89009
+    "lines": 89015
    },
    {
     "name": "Claude",
