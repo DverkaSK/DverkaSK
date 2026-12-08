@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T01:26:40Z",
+ "updated": "2026-12-08T17:46:55Z",
  "week": {
-  "ai_lines": 17509,
+  "ai_lines": 21473,
   "human_lines": 1251,
   "days": [
    {
@@ -26,22 +26,22 @@
    },
    {
     "date": "2026-12-07",
-    "seconds": 44268
+    "seconds": 44338
    },
    {
     "date": "2026-12-08",
-    "seconds": 0
+    "seconds": 34234
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8436387,
-  "daily_average": 8617,
+  "total_seconds": 8439012,
+  "daily_average": 8611,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6364125
+    "seconds": 6364289
    },
    {
     "name": "SQL",
@@ -49,15 +49,15 @@
    },
    {
     "name": "YAML",
-    "seconds": 406334
+    "seconds": 406341
    },
    {
     "name": "XML",
-    "seconds": 131421
+    "seconds": 131568
    },
    {
     "name": "Markdown",
-    "seconds": 129941
+    "seconds": 130001
    },
    {
     "name": "Groovy",
@@ -65,11 +65,11 @@
    },
    {
     "name": "JSON",
-    "seconds": 108763
+    "seconds": 108779
    },
    {
     "name": "Python",
-    "seconds": 88019
+    "seconds": 88208
    },
    {
     "name": "Kotlin",
@@ -89,7 +89,7 @@
    },
    {
     "name": "TypeScript",
-    "seconds": 44245
+    "seconds": 44468
    },
    {
     "name": "C++",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 20634
+    "seconds": 21814
    },
    {
     "name": "Docker",
@@ -109,7 +109,7 @@
    },
    {
     "name": "Java Properties",
-    "seconds": 15581
+    "seconds": 15586
    },
    {
     "name": "Properties",
@@ -129,7 +129,7 @@
    },
    {
     "name": "TOML",
-    "seconds": 4580
+    "seconds": 4583
    },
    {
     "name": "C#",
@@ -299,11 +299,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1367751
+    "seconds": 1387904
    },
    {
     "name": "Warp",
-    "seconds": 380494
+    "seconds": 383057
    },
    {
     "name": "GoLand",
@@ -333,7 +333,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 90969
+    "lines": 96379
    },
    {
     "name": "Claude",
