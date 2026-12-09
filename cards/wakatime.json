@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-08T17:46:55Z",
+ "updated": "2026-12-09T03:20:33Z",
  "week": {
-  "ai_lines": 21473,
-  "human_lines": 1251,
+  "ai_lines": 23151,
+  "human_lines": 2989,
   "days": [
-   {
-    "date": "2026-12-02",
-    "seconds": 10171
-   },
    {
     "date": "2026-12-03",
     "seconds": 47992
@@ -30,22 +26,26 @@
    },
    {
     "date": "2026-12-08",
-    "seconds": 34234
+    "seconds": 45849
+   },
+   {
+    "date": "2026-12-09",
+    "seconds": 5683
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8439012,
+  "total_seconds": 8447738,
   "daily_average": 8611,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6364289
+    "seconds": 6365970
    },
    {
     "name": "SQL",
-    "seconds": 481840
+    "seconds": 481857
    },
    {
     "name": "YAML",
@@ -53,23 +53,23 @@
    },
    {
     "name": "XML",
-    "seconds": 131568
+    "seconds": 131941
    },
    {
     "name": "Markdown",
-    "seconds": 130001
+    "seconds": 130353
    },
    {
     "name": "Groovy",
-    "seconds": 111867
+    "seconds": 111875
    },
    {
     "name": "JSON",
-    "seconds": 108779
+    "seconds": 109569
    },
    {
     "name": "Python",
-    "seconds": 88208
+    "seconds": 88243
    },
    {
     "name": "Kotlin",
@@ -89,7 +89,7 @@
    },
    {
     "name": "TypeScript",
-    "seconds": 44468
+    "seconds": 44489
    },
    {
     "name": "C++",
@@ -101,15 +101,15 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 21814
+    "seconds": 22199
    },
    {
     "name": "Docker",
-    "seconds": 18296
+    "seconds": 18324
    },
    {
     "name": "Java Properties",
-    "seconds": 15586
+    "seconds": 16296
    },
    {
     "name": "Properties",
@@ -168,6 +168,10 @@
     "seconds": 1228
    },
    {
+    "name": "GLSL",
+    "seconds": 1219
+   },
+   {
     "name": "CLASS",
     "seconds": 1126
    },
@@ -194,10 +198,6 @@
    {
     "name": "Mustache",
     "seconds": 624
-   },
-   {
-    "name": "GLSL",
-    "seconds": 551
    },
    {
     "name": "pack.mcmeta JSON",
@@ -299,11 +299,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1387904
+    "seconds": 1414294
    },
    {
     "name": "Warp",
-    "seconds": 383057
+    "seconds": 387100
    },
    {
     "name": "GoLand",
@@ -333,7 +333,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 96379
+    "lines": 102031
    },
    {
     "name": "Claude",

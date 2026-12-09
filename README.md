@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: VIOLENT VIRA — Saccharine; mzlff, STED.D — однополярности; Порнофильмы — Прости. Прощай. Привет; chrome.fm — Like Waves; chrome.fm — Daystar" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Земфира — ромашки; Грибы, Sимптом — Копы; Thirty Seconds to Mars — Edge Of The Earth; Порнофильмы — Прости. Прощай. Привет; t.A.T.u. — Я сошла с ума" /></picture></a>
 </p>
 <!-- playlist:end -->
 
