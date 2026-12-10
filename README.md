@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Грибы, Sимптом — Копы; Король и Шут — Кукла колдуна; Bleed — Fixate; VIOLENT VIRA — I Don't Care; Земфира — П.М.М.Л." /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Vinnie Dixie — Cyberpunk 2077; Arctic Monkeys — 505; Halou — Honeythief; chrome.fm — Daystar; mzlff, STED.D — однополярности" /></picture></a>
 </p>
 <!-- playlist:end -->
 

@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-09T20:06:47Z",
+ "updated": "2026-12-10T13:24:57Z",
  "week": {
-  "ai_lines": 23157,
-  "human_lines": 2989,
+  "ai_lines": 17143,
+  "human_lines": 2013,
   "days": [
-   {
-    "date": "2026-12-03",
-    "seconds": 47992
-   },
    {
     "date": "2026-12-04",
     "seconds": 15582
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-09",
-    "seconds": 10693
+    "seconds": 13606
+   },
+   {
+    "date": "2026-12-10",
+    "seconds": 20789
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8447738,
-  "daily_average": 8611,
+  "total_seconds": 8449629,
+  "daily_average": 8605,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -49,15 +49,15 @@
    },
    {
     "name": "YAML",
-    "seconds": 406341
+    "seconds": 406347
    },
    {
     "name": "XML",
-    "seconds": 131941
+    "seconds": 132905
    },
    {
     "name": "Markdown",
-    "seconds": 130353
+    "seconds": 130367
    },
    {
     "name": "Groovy",
@@ -65,11 +65,11 @@
    },
    {
     "name": "JSON",
-    "seconds": 109569
+    "seconds": 109592
    },
    {
     "name": "Python",
-    "seconds": 88243
+    "seconds": 88252
    },
    {
     "name": "Kotlin",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 22199
+    "seconds": 22200
    },
    {
     "name": "Docker",
@@ -109,7 +109,7 @@
    },
    {
     "name": "Java Properties",
-    "seconds": 16296
+    "seconds": 16490
    },
    {
     "name": "Properties",
@@ -117,7 +117,7 @@
    },
    {
     "name": "Bash",
-    "seconds": 8516
+    "seconds": 8787
    },
    {
     "name": "CSS",
@@ -129,7 +129,7 @@
    },
    {
     "name": "TOML",
-    "seconds": 4583
+    "seconds": 4598
    },
    {
     "name": "C#",
@@ -153,11 +153,15 @@
    },
    {
     "name": "Rust",
-    "seconds": 1689
+    "seconds": 1850
    },
    {
     "name": "Assembly",
     "seconds": 1556
+   },
+   {
+    "name": "GLSL",
+    "seconds": 1260
    },
    {
     "name": "Batchfile",
@@ -166,10 +170,6 @@
    {
     "name": "Git Config",
     "seconds": 1228
-   },
-   {
-    "name": "GLSL",
-    "seconds": 1219
    },
    {
     "name": "CLASS",
@@ -299,11 +299,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1414294
+    "seconds": 1420536
    },
    {
     "name": "Warp",
-    "seconds": 387100
+    "seconds": 388837
    },
    {
     "name": "GoLand",
@@ -333,7 +333,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 102031
+    "lines": 102978
    },
    {
     "name": "Claude",
