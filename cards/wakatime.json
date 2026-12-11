@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-10T13:24:57Z",
+ "updated": "2026-12-11T08:57:37Z",
  "week": {
-  "ai_lines": 17143,
-  "human_lines": 2013,
+  "ai_lines": 18916,
+  "human_lines": 3146,
   "days": [
-   {
-    "date": "2026-12-04",
-    "seconds": 15582
-   },
    {
     "date": "2026-12-05",
     "seconds": 27107
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-12-10",
-    "seconds": 20789
+    "seconds": 45212
+   },
+   {
+    "date": "2026-12-11",
+    "seconds": 14400
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8449629,
-  "daily_average": 8605,
+  "total_seconds": 8456973,
+  "daily_average": 8603,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6365970
+    "seconds": 6365983
    },
    {
     "name": "SQL",
@@ -53,27 +53,27 @@
    },
    {
     "name": "XML",
-    "seconds": 132905
+    "seconds": 134077
    },
    {
     "name": "Markdown",
-    "seconds": 130367
+    "seconds": 132149
    },
    {
     "name": "Groovy",
-    "seconds": 111875
+    "seconds": 111882
    },
    {
     "name": "JSON",
-    "seconds": 109592
+    "seconds": 109641
    },
    {
     "name": "Python",
-    "seconds": 88252
+    "seconds": 88710
    },
    {
     "name": "Kotlin",
-    "seconds": 68953
+    "seconds": 69021
    },
    {
     "name": "Go",
@@ -101,11 +101,11 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 22200
+    "seconds": 22804
    },
    {
     "name": "Docker",
-    "seconds": 18324
+    "seconds": 18330
    },
    {
     "name": "Java Properties",
@@ -117,11 +117,11 @@
    },
    {
     "name": "Bash",
-    "seconds": 8787
+    "seconds": 9085
    },
    {
     "name": "CSS",
-    "seconds": 7755
+    "seconds": 7878
    },
    {
     "name": "Smali",
@@ -164,12 +164,12 @@
     "seconds": 1260
    },
    {
-    "name": "Batchfile",
-    "seconds": 1232
+    "name": "Git Config",
+    "seconds": 1245
    },
    {
-    "name": "Git Config",
-    "seconds": 1228
+    "name": "Batchfile",
+    "seconds": 1232
    },
    {
     "name": "CLASS",
@@ -200,6 +200,10 @@
     "seconds": 624
    },
    {
+    "name": "UnrealScript",
+    "seconds": 553
+   },
+   {
     "name": "pack.mcmeta JSON",
     "seconds": 527
    },
@@ -210,6 +214,10 @@
    {
     "name": "SPI",
     "seconds": 419
+   },
+   {
+    "name": "Diff",
+    "seconds": 417
    },
    {
     "name": "TeX",
@@ -284,10 +292,6 @@
     "seconds": 68
    },
    {
-    "name": "Diff",
-    "seconds": 65
-   },
-   {
     "name": "TSV",
     "seconds": 64
    }
@@ -299,11 +303,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1420536
+    "seconds": 1445170
    },
    {
     "name": "Warp",
-    "seconds": 388837
+    "seconds": 396572
    },
    {
     "name": "GoLand",
@@ -333,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 102978
+    "lines": 106378
    },
    {
     "name": "Claude",
@@ -349,7 +353,7 @@
    },
    {
     "name": "Fable",
-    "lines": 10423
+    "lines": 11970
    },
    {
     "name": "Gemini",
