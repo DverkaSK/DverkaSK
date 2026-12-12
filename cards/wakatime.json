@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-12T05:19:01Z",
+ "updated": "2026-12-12T21:42:30Z",
  "week": {
-  "ai_lines": 21530,
-  "human_lines": 3270,
+  "ai_lines": 20599,
+  "human_lines": 3436,
   "days": [
-   {
-    "date": "2026-12-06",
-    "seconds": 42419
-   },
    {
     "date": "2026-12-07",
     "seconds": 44338
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-12",
-    "seconds": 9981
+    "seconds": 50894
+   },
+   {
+    "date": "2026-12-13",
+    "seconds": 2556
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8459794,
-  "daily_average": 8597,
+  "total_seconds": 8466057,
+  "daily_average": 8595,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -49,15 +49,15 @@
    },
    {
     "name": "YAML",
-    "seconds": 406367
+    "seconds": 406406
    },
    {
     "name": "XML",
-    "seconds": 134420
+    "seconds": 134444
    },
    {
     "name": "Markdown",
-    "seconds": 132237
+    "seconds": 132534
    },
    {
     "name": "Groovy",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Python",
-    "seconds": 88959
+    "seconds": 89282
    },
    {
     "name": "Kotlin",
@@ -89,7 +89,7 @@
    },
    {
     "name": "TypeScript",
-    "seconds": 44502
+    "seconds": 44503
    },
    {
     "name": "C++",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 23145
+    "seconds": 23387
    },
    {
     "name": "Docker",
@@ -117,11 +117,11 @@
    },
    {
     "name": "Bash",
-    "seconds": 9117
+    "seconds": 9202
    },
    {
     "name": "CSS",
-    "seconds": 7889
+    "seconds": 7966
    },
    {
     "name": "Smali",
@@ -137,7 +137,11 @@
    },
    {
     "name": "PowerShell",
-    "seconds": 3905
+    "seconds": 4112
+   },
+   {
+    "name": "Rust",
+    "seconds": 3752
    },
    {
     "name": "Nginx configuration file",
@@ -150,10 +154,6 @@
    {
     "name": "Shell Script",
     "seconds": 1895
-   },
-   {
-    "name": "Rust",
-    "seconds": 1850
    },
    {
     "name": "Assembly",
@@ -197,7 +197,7 @@
    },
    {
     "name": "UnrealScript",
-    "seconds": 631
+    "seconds": 689
    },
    {
     "name": "Mustache",
@@ -303,11 +303,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1471417
+    "seconds": 1494101
    },
    {
     "name": "Warp",
-    "seconds": 402615
+    "seconds": 416448
    },
    {
     "name": "GoLand",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 107922
+    "lines": 109358
    },
    {
     "name": "Claude",
@@ -353,7 +353,7 @@
    },
    {
     "name": "Fable",
-    "lines": 11970
+    "lines": 12633
    },
    {
     "name": "Gemini",
