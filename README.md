@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: VIOLENT VIRA — I Don't Care; Cryptospital — Death's Hourglass; t.A.T.u. — Нас не догонят; pyrokinesis — Сахарная вата; Bleed — Through The Cylinder" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Король и Шут — Кукла колдуна; pyrokinesis — Девочка из Кони-Айленд; Another Day's Armor — Fallen For; chrome.fm — Daystar; Arctic Monkeys — 505" /></picture></a>
 </p>
 <!-- playlist:end -->
 
