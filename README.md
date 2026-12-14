@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Another Day's Armor — Fallen For; Bring Me The Horizon — Can You Feel My Heart; Darke Complex — Void; Грибы, Sимптом — Копы; Slaughter to Prevail — Viking" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Земфира — ромашки; chrome.fm — Daystar; mzlff, STED.D — однополярности; Порнофильмы — Прости. Прощай. Привет; VIOLENT VIRA — Saccharine" /></picture></a>
 </p>
 <!-- playlist:end -->
 

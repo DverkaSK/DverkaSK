@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-13T12:00:43Z",
+ "updated": "2026-12-14T07:25:11Z",
  "week": {
-  "ai_lines": 20599,
-  "human_lines": 3436,
+  "ai_lines": 17106,
+  "human_lines": 3173,
   "days": [
-   {
-    "date": "2026-12-07",
-    "seconds": 44338
-   },
    {
     "date": "2026-12-08",
     "seconds": 45849
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-13",
-    "seconds": 10303
+    "seconds": 21498
+   },
+   {
+    "date": "2026-12-14",
+    "seconds": 0
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8466057,
-  "daily_average": 8595,
+  "total_seconds": 8471927,
+  "daily_average": 8592,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -52,12 +52,12 @@
     "seconds": 406406
    },
    {
-    "name": "XML",
-    "seconds": 134444
+    "name": "Markdown",
+    "seconds": 134850
    },
    {
-    "name": "Markdown",
-    "seconds": 132534
+    "name": "XML",
+    "seconds": 134444
    },
    {
     "name": "Groovy",
@@ -124,8 +124,16 @@
     "seconds": 7966
    },
    {
+    "name": "PowerShell",
+    "seconds": 6615
+   },
+   {
     "name": "Smali",
     "seconds": 5126
+   },
+   {
+    "name": "Rust",
+    "seconds": 4646
    },
    {
     "name": "TOML",
@@ -134,14 +142,6 @@
    {
     "name": "C#",
     "seconds": 4178
-   },
-   {
-    "name": "PowerShell",
-    "seconds": 4112
-   },
-   {
-    "name": "Rust",
-    "seconds": 3752
    },
    {
     "name": "Nginx configuration file",
@@ -164,12 +164,12 @@
     "seconds": 1260
    },
    {
-    "name": "Git Config",
-    "seconds": 1245
+    "name": "Batchfile",
+    "seconds": 1251
    },
    {
-    "name": "Batchfile",
-    "seconds": 1232
+    "name": "Git Config",
+    "seconds": 1245
    },
    {
     "name": "CLASS",
@@ -303,11 +303,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1494101
+    "seconds": 1506985
    },
    {
     "name": "Warp",
-    "seconds": 416448
+    "seconds": 418411
    },
    {
     "name": "GoLand",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 109358
+    "lines": 111275
    },
    {
     "name": "Claude",
