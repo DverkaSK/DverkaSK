@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-15T09:37:29Z",
+ "updated": "2026-12-16T05:38:47Z",
  "week": {
-  "ai_lines": 12679,
-  "human_lines": 1823,
+  "ai_lines": 11921,
+  "human_lines": 1830,
   "days": [
-   {
-    "date": "2026-12-09",
-    "seconds": 13606
-   },
    {
     "date": "2026-12-10",
     "seconds": 45212
@@ -22,7 +18,7 @@
    },
    {
     "date": "2026-12-13",
-    "seconds": 21563
+    "seconds": 21635
    },
    {
     "date": "2026-12-14",
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-15",
-    "seconds": 9449
+    "seconds": 35866
+   },
+   {
+    "date": "2026-12-16",
+    "seconds": 1706
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8475484,
-  "daily_average": 8587,
+  "total_seconds": 8478088,
+  "daily_average": 8581,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -53,7 +53,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 135020
+    "seconds": 135424
    },
    {
     "name": "XML",
@@ -65,7 +65,7 @@
    },
    {
     "name": "JSON",
-    "seconds": 110032
+    "seconds": 110479
    },
    {
     "name": "Python",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 24624
+    "seconds": 24997
    },
    {
     "name": "Docker",
@@ -125,7 +125,7 @@
    },
    {
     "name": "PowerShell",
-    "seconds": 6715
+    "seconds": 6855
    },
    {
     "name": "Smali",
@@ -192,12 +192,12 @@
     "seconds": 895
    },
    {
-    "name": "V shell",
-    "seconds": 734
+    "name": "UnrealScript",
+    "seconds": 768
    },
    {
-    "name": "UnrealScript",
-    "seconds": 704
+    "name": "V shell",
+    "seconds": 734
    },
    {
     "name": "Mustache",
@@ -303,11 +303,11 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1521880
+    "seconds": 1529230
    },
    {
     "name": "Warp",
-    "seconds": 425840
+    "seconds": 433180
    },
    {
     "name": "GoLand",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 112320
+    "lines": 112376
    },
    {
     "name": "Claude",
@@ -353,7 +353,7 @@
    },
    {
     "name": "Fable",
-    "lines": 12813
+    "lines": 12827
    },
    {
     "name": "Gemini",
