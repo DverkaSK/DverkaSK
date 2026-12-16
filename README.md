@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Vinnie Dixie — Cyberpunk 2077; Slaughter to Prevail — Viking; Bring Me The Horizon — Can You Feel My Heart; chrome.fm — Like Waves; David Bowie — The Man Who Sold the World" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Земфира — ромашки; pyrokinesis — Сахарная вата; Порнофильмы — Праздник; chrome.fm — Daystar; t.A.T.u. — Я сошла с ума" /></picture></a>
 </p>
 <!-- playlist:end -->
 
