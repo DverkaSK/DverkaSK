@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-17T12:31:47Z",
+ "updated": "2026-12-17T21:51:19Z",
  "week": {
-  "ai_lines": 7161,
-  "human_lines": 695,
+  "ai_lines": 5727,
+  "human_lines": 675,
   "days": [
-   {
-    "date": "2026-12-11",
-    "seconds": 48659
-   },
    {
     "date": "2026-12-12",
     "seconds": 50894
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-12-17",
-    "seconds": 1161
+    "seconds": 14601
+   },
+   {
+    "date": "2026-12-18",
+    "seconds": 0
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8478147,
-  "daily_average": 8572,
+  "total_seconds": 8479284,
+  "daily_average": 8565,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6366889
+    "seconds": 6367102
    },
    {
     "name": "SQL",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 135425
+    "seconds": 135609
    },
    {
     "name": "XML",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 24997
+    "seconds": 25242
    },
    {
     "name": "Docker",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1532203
+    "seconds": 1540946
    },
    {
     "name": "Warp",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 112562
+    "lines": 112673
    },
    {
     "name": "Claude",

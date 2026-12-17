@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Vinnie Dixie — Cyberpunk 2077; The Birthday Massacre — Red Stars; Lead Horizon — Totally Spies; chrome.fm — Like Waves; pyrokinesis — Сахарная вата" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Arctic Monkeys — 505; VIOLENT VIRA — Saccharine; Lead Horizon — Afterlife; Порнофильмы — Прости. Прощай. Привет; Cryptospital — Death's Hourglass" /></picture></a>
 </p>
 <!-- playlist:end -->
 
