@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Bring Me The Horizon — Can You Feel My Heart; Bleed — Through The Cylinder; pyrokinesis — Девочка из Кони-Айленд; Cryptospital — Death's Hourglass; Nirvana — Smells Like Teen Spirit" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Bleed — Slip; mzlff, STED.D — однополярности; pyrokinesis — Сахарная вата; Another Day's Armor — Fallen For; Грибы, Sимптом — Копы" /></picture></a>
 </p>
 <!-- playlist:end -->
 
