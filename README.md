@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Arctic Monkeys — 505; VIOLENT VIRA — Saccharine; Lead Horizon — Afterlife; Порнофильмы — Прости. Прощай. Привет; Cryptospital — Death's Hourglass" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Slaughter to Prevail — Viking; David Bowie — The Man Who Sold the World; Земфира — П.М.М.Л.; chrome.fm — Daystar; Bring Me The Horizon — Can You Feel My Heart" /></picture></a>
 </p>
 <!-- playlist:end -->
 
