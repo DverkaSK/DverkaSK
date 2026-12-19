@@ -11,6 +11,7 @@
   <a href="https://wakatime.com/@DverkaSK"><img src="https://wakatime.com/badge/user/31b69023-1a97-41b5-8c73-e96120039f47.svg" alt="wakatime" /></a>
 </p>
 
+<!-- Отключено до нового README
 <p align="center">
   <a href="https://www.spigotmc.org/members/dverkask.1954357/"><img src="https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge&logo=spigotmc&logoColor=white" alt="Spigot" /></a>
   <a href="https://modrinth.com/user/DverkaSK"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth" /></a>
@@ -142,17 +143,14 @@
   <a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/ai-models-dark.svg" /><img src="cards/ai-models-light.svg" alt="AI Models" /></picture></a>
 </p>
 
-<!--
 <p align="center">
   <a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/apps-dark.svg" /><img src="cards/apps-light.svg" alt="Other Apps" /></picture></a>
 </p>
--->
 
-<!-- playlist:start -->
 <p align="center">
   <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: pyrokinesis — Девочка из Кони-Айленд; Bleed — Fixate; David Bowie — The Man Who Sold the World; t.A.T.u. — Я сошла с ума; Arctic Monkeys — 505" /></picture></a>
 </p>
-<!-- playlist:end -->
+-->
 
 <!--
 <details>
