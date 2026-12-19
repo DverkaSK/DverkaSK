@@ -150,7 +150,7 @@
 
 <!-- playlist:start -->
 <p align="center">
-  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: Земфира — П.М.М.Л.; Darke Complex — Void; Король и Шут — Кукла колдуна; t.A.T.u. — Нас не догонят; chrome.fm — Daystar" /></picture></a>
+  <a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/playlist-dark.svg" /><img src="cards/playlist-light.svg" alt="Stood the test of time: pyrokinesis — Девочка из Кони-Айленд; Bleed — Fixate; David Bowie — The Man Who Sold the World; t.A.T.u. — Я сошла с ума; Arctic Monkeys — 505" /></picture></a>
 </p>
 <!-- playlist:end -->
 
