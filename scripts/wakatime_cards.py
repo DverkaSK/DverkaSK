@@ -1,4 +1,5 @@
-"""Generates WakaTime stat cards (dark and light) into the cards/ directory."""
+"""Fetches WakaTime stats into cards/wakatime.json (the README house and dverka.sk draw from it).
+--posters also renders the old poster cards."""
 import json
 import math
 import os
@@ -384,11 +385,13 @@ def main():
     if not all_time:
         print('All-time WakaTime stats are not ready yet, keeping the previous cards for them')
     os.makedirs(OUT_DIR, exist_ok=True)
-    for name, render in build_cards(week_lines, all_time).items():
-        for theme, t in THEMES.items():
-            with open(os.path.join(OUT_DIR, f'{name}-{theme}.svg'), 'w', encoding='utf-8', newline='\n') as f:
-                f.write(render(t))
-        print(f'Generated {name}')
+    # the README is drawn by scripts/house/build.py from wakatime.json; the old poster cards only on request
+    if '--posters' in sys.argv:
+        for name, render in build_cards(week_lines, all_time).items():
+            for theme, t in THEMES.items():
+                with open(os.path.join(OUT_DIR, f'{name}-{theme}.svg'), 'w', encoding='utf-8', newline='\n') as f:
+                    f.write(render(t))
+            print(f'Generated {name}')
     data = build_json(week_lines, all_time)
     path = os.path.join(OUT_DIR, 'wakatime.json')
     if not all_time and os.path.exists(path):

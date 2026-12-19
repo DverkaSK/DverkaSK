@@ -5,3 +5,6 @@ palettes/
 __pycache__/
 chr_*/
 _freeze.html
+messenger/
+_avatars.*
+room/

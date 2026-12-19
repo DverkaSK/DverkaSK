@@ -88,8 +88,15 @@ def palette(tracks):
     a = next((h for h in hues if h is not None), FALLBACK_HUE)
     # partner hue: a harmonic offset from the accent; prefer one another cover in the list
     # actually has, then the one that glows best
-    others = [h for h in hues[1:] if h is not None]
+    return skin(a, [h for h in hues[1:] if h is not None])
 
+
+TS = .55  # saturation of the accent (title bar, selection, buttons lit)
+PS = .5   # saturation of the LCD phosphor
+
+
+def skin(a, others=()):
+    """Whole colour scheme from the accent hue `a`; `others`: hues worth echoing in the partner hue."""
     def score(off):
         h = (a + off) % 1
         # glow quality first; a partner that another cover really has earns a 20 degree bonus
@@ -101,26 +108,27 @@ def palette(tracks):
     c.update(chassis=hx(a, .13, .195), chassis2=hx(a, .13, .178), hi=hx(a, .14, .34), lo=hx(a, .16, .10),
              face=hx(a, .13, .245), btn_ico=hx(a, .2, .86))
     # title bar: the accent itself, lightness raised until the dark caption is clearly readable
-    title_txt = hx(a, .85, .07)
-    l = .5
-    while contrast(hx(a, .92, l), title_txt) < 5 and l < .72:
+    # muted (TS ~ .5): old skins were dusty, not neon, and full saturation hurts on a dark page
+    title_txt = hx(a, .45, .1)
+    l = .52
+    while contrast(hx(a, TS, l), title_txt) < 5 and l < .74:
         l += .01
-    c.update(title_a=hx(a, .95, l + .07), title_b=hx(a, .92, l), title_c=hx(a, .9, l - .08),
-             title_txt=title_txt, title_dim=hx(a, .85, .24), cur_txt=title_txt)
+    c.update(title_a=hx(a, TS, l + .06), title_b=hx(a, TS, l), title_c=hx(a, TS, l - .07),
+             title_txt=title_txt, title_dim=hx(a, .4, .27), cur_txt=title_txt)
     c["cur_bg"] = c["title_b"]
     # LCD: partner-hue phosphor on deep tinted glass of the same hue (dark teal, dark amber...),
     # text contrast checked against the brightest (backlit) top of the glass
-    lcd = hx(p, .6, .075)
-    lt = .62
-    while contrast(hx(p, .95, lt), hx(p, .6, .12)) < 7 and lt < .88:
+    lcd = hx(p, .32, .08)
+    lt = .6
+    while contrast(hx(p, PS, lt), hx(p, .32, .12)) < 7 and lt < .86:
         lt += .01
-    c.update(lcd=lcd, lcd_ghost=hx(p, .55, .13), lcd_txt=hx(p, .95, lt), lcd_dim=hx(p, .7, lt - .2),
-             list_bg=hx(p, .55, .065), list_alt=hx(p, .55, .088), list_txt=hx(p, .85, lt - .04),
-             backlight=hx(p, .9, .7))
+    c.update(lcd=lcd, lcd_ghost=hx(p, .3, .135), lcd_txt=hx(p, PS, lt), lcd_dim=hx(p, PS * .8, lt - .2),
+             list_bg=hx(p, .28, .07), list_alt=hx(p, .28, .092), list_txt=hx(p, PS * .9, lt - .04),
+             backlight=hx(p, .5, .7))
     # equalizer: phosphor at the bottom flowing into the accent at the top, along the brighter side
     # of the colour wheel so the middle never turns muddy
     c["eq"] = eq_ramp(p, a)
-    c["peak"] = hx(a, .95, .86)
+    c["peak"] = hx(a, TS, .86)
     c["hue_a"], c["hue_p"] = a, p
     return c
 
@@ -196,8 +204,8 @@ def recolor_kolobok(path, pastel, white_phones=False):
 
 def eq_ramp(p, a, n=14):
     d = (a - p) % 1
-    delta = max((d, d - 1), key=lambda dd: luminance(hx(p + dd / 2, .95, .58)))
-    return [hx(p + delta * k / (n - 1), .95, .6 + .04 * k / (n - 1)) for k in range(n)]
+    delta = max((d, d - 1), key=lambda dd: luminance(hx(p + dd / 2, .55, .6)))
+    return [hx(p + delta * k / (n - 1), .52, .62 + .04 * k / (n - 1)) for k in range(n)]
 
 
 # ---------- primitives ----------
@@ -327,6 +335,18 @@ REPEAT = ("......#...",
           "...#......")
 
 
+NOTE1 = ("..##",
+         "..#.",
+         "..#.",
+         "###.",
+         "###.")
+NOTE2 = ("..#####",
+         "..#...#",
+         "..#...#",
+         "###.###",
+         "###.###")
+
+
 def pixels(art, x, y, fill):
     """Pixel-art icon from rows of '#' and '.', one char = one 2px sprite pixel."""
     d = "".join(f"M{x + c * U} {y + r * U}h{U}v{U}h-{U}z" for r, row in enumerate(art) for c, ch in enumerate(row) if ch == "#")
@@ -383,7 +403,7 @@ def eq(x, y, w, h, css, bars=16, frames=24, fps=10):
 
 def card_svg(tracks, playlist, dark=True):
     """The player for `tracks` (the first one is playing) from the playlist named `playlist`.
-    `dark`: page theme it sits on; only the listener's headphones change (white on dark, black on light)."""
+    `dark`: page theme it sits on (kept for the caller; the card itself looks the same on both)."""
 
     C.clear()
     C.update(palette(tracks))
@@ -393,7 +413,7 @@ def card_svg(tracks, playlist, dark=True):
     artist = lambda t: ", ".join(a["name"] for a in t["artists"])
 
     parts, css, defs = [], [], []
-    roof = 56
+    roof = 0
     P = 8                         # inner padding of the chassis
     title_h, disp_h, ctl_h, row_h = 32, 104, 40, 44
     list_h = len(tracks) * row_h + 12
@@ -439,7 +459,7 @@ def card_svg(tracks, playlist, dark=True):
                  f'preserveAspectRatio="xMidYMid slice" href="{now["art"]}"/>')
 
     lx = P + disp_h + 8
-    lw = 470
+    lw = 322
     parts.append(bevel(lx, dy, lw, disp_h, C["lcd"], up=False))
     defs.append('<filter id="glow" x="-10%" y="-30%" width="120%" height="160%">'
                 '<feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/>'
@@ -462,7 +482,25 @@ def card_svg(tracks, playlist, dark=True):
     parts.append(f'<g filter="url(#glow)">{text(ix, clk_y, "/ " + mmss(dur), C["lcd_dim"])}</g>')
     parts.append(backlight(lx, dy, lw, disp_h) + scanlines(lx, dy, lw, disp_h) + glare(lx, dy, lw, disp_h))
 
-    sx = lx + lw + 8
+    # the listener's window: a kolobok in headphones sits in the player, bobbing along, notes drifting up
+    kx, kw = lx + lw + 8, 140
+    parts.append(bevel(kx, dy, kw, disp_h, C["lcd"], up=False))
+    defs.append(f'<radialGradient id="halo"><stop offset="0" stop-color="{C["lcd_txt"]}" stop-opacity=".22"/>'
+                f'<stop offset="1" stop-color="{C["lcd_txt"]}" stop-opacity="0"/></radialGradient>')
+    parts.append(f'<ellipse cx="{kx + kw // 2}" cy="{dy + disp_h // 2 + 6}" rx="{kw // 2 - 6}" ry="{disp_h // 2 - 6}" fill="url(#halo)"/>')
+    h_music, _ = kolobok_colors(tracks, C["hue_a"], C["hue_p"])
+    kb = recolor_kolobok(ASSETS / "koloboks" / "music.png", h_music, white_phones=True)
+    ks = 3
+    parts.append(f'<image x="{kx + kw // 2 - 14 * ks}" y="{dy + disp_h - 6 - 24 * ks}" width="{28 * ks}" height="{25 * ks}" '
+                 f'style="image-rendering:pixelated" href="data:image/png;base64,{base64.b64encode(kb).decode()}"/>')
+    for i, (art, nx, dly) in enumerate(((NOTE1, kx + 12, 0), (NOTE2, kx + kw - 30, 1.4), (NOTE1, kx + 20, 2.1))):
+        css.append(f".nt{i} {{ opacity: 0; animation: nt 2.8s steps(12) {dly}s infinite; }}")
+        parts.append(f'<g class="nt{i}">{pixels(art, nx, dy + 54 + (i % 2) * 6, C["lcd_txt"])}</g>')
+    css.append("@keyframes nt { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: 1; } 75% { opacity: 1; }"
+               " 100% { opacity: 0; transform: translateY(-28px); } }")
+    parts.append(backlight(kx, dy, kw, disp_h) + glare(kx, dy, kw, disp_h))
+
+    sx = kx + kw + 8
     sw = W - P - sx
     parts.append(bevel(sx, dy, sw, disp_h, C["lcd"], up=False))
     parts.append(eq(sx, dy, sw, disp_h, css))
@@ -528,10 +566,6 @@ def card_svg(tracks, playlist, dark=True):
 
     parts.append(backlight(P, py, W - 2 * P, list_h, .06))
 
-    # koloboks on the roof: the listener over the LCD, the dancer over the spectrum he dances to
-    h_music, h_dance = kolobok_colors(tracks, C["hue_a"], C["hue_p"])
-    parts.append(sprite("music", lx + 150, y0 + 2, recolor_kolobok(ASSETS / "koloboks" / "music.png", h_music, white_phones=dark)))
-    parts.append(sprite("dance", sx + sw // 2, y0 + 2, recolor_kolobok(ASSETS / "koloboks" / "dance.png", h_dance)))
 
     H = y0 + body_h
     style = ("<style>" + font_face() + " " + " ".join(css) +

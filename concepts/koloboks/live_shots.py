@@ -4,7 +4,7 @@ from pathlib import Path
 import websocket
 
 out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
-page = (Path(__file__).resolve().parent / "preview-player.html").as_uri()
+page = (Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).resolve().parent / "preview-player.html").resolve().as_uri()
 proc = subprocess.Popen([r"C:/Program Files/Google/Chrome/Application/chrome.exe", "--headless=new",
                          f"--user-data-dir={out / 'profile'}", "--remote-debugging-port=9333",
                          "--window-size=920,620", "--hide-scrollbars", page])

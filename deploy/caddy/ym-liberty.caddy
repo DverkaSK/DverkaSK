@@ -1,0 +1,56 @@
+# YM Liberty (веб / Telegram Mini App): прокси к Яндекс Музыке на том же домене.
+#
+# Зачем: api.music.yandex.net отвечает 403 на любой запрос с чужим Origin,
+# а storage-хосты с аудио не отдают CORS. Страница /ym/ ходит сюда, прокси
+# убирает Origin/Referer/Cookie и пересылает запрос дальше.
+#
+# Подключить внутри блока сайта в /etc/caddy/Caddyfile:
+#
+#     dverka.sk {
+#         import /etc/caddy/ym-liberty.caddy
+#         ...
+#     }
+#
+# Статика лежит в /var/www/dverka.sk/ym (site/ym, собирается
+# ym-liberty-android/tools/build-web.js) и отдаётся обычным file_server.
+#
+# Токены Яндекса идут в заголовке Authorization. Caddy его не логирует,
+# в строке запроса токенов нет.
+
+# /ym/api/<path> -> https://api.music.yandex.net/<path>
+handle_path /ym/api/* {
+	reverse_proxy https://api.music.yandex.net {
+		header_up Host api.music.yandex.net
+		header_up -Origin
+		header_up -Referer
+		header_up -Cookie
+		header_up -X-Forwarded-*
+		header_down -Set-Cookie
+	}
+}
+
+# /ym/media/<host>.yandex.net/<path> -> https://<host>.yandex.net/<path>
+# XML download-info (storage.mds.yandex.net) и сам аудиопоток (*.storage.yandex.net).
+@ymMedia path_regexp ymm ^/ym/media/((?:[a-z0-9-]+\.)+yandex\.net)(/.*)$
+handle @ymMedia {
+	rewrite * {re.ymm.2}?{query}
+	reverse_proxy {re.ymm.1}:443 {
+		header_up Host {re.ymm.1}
+		header_up -Origin
+		header_up -Referer
+		header_up -Cookie
+		header_up -X-Forwarded-*
+		header_down -Set-Cookie
+		# аудио отдаём сразу, без буферизации
+		flush_interval -1
+		transport http {
+			tls
+			tls_server_name {re.ymm.1}
+		}
+	}
+}
+
+# Всё остальное под /ym/media/ (чужие хосты) не проксируем.
+handle /ym/media/* {
+	respond 403
+}

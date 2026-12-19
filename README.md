@@ -152,6 +152,22 @@
 </p>
 -->
 
+<!-- Концепт: дом колобков (не показывается). Шапка — header/prism.py, этажи — scripts/house
+(python scripts/house/build.py --preview). Чтобы включить: раскомментировать и обернуть блок дома
+в маркеры house:start / house:end, тогда CI будет обновлять его сам.
+<p align="center"><img src="header/header.svg" width="100%" alt="DverkaSK" /></p>
+
+<p align="center"><a href="https://github.com/DverkaSK?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-roof-dark.svg" /><img src="cards/house-roof-light.svg" alt="DverkaSK. My stack before 2026: Java, Kotlin, Python, Go, TypeScript, Groovy, IntelliJ IDEA, Eclipse, PyCharm, GoLand, DataGrip, CLion, RustRover, VS Code, OpenCode, Postman, Bruno, Git, Bash, Spring Boot, Quarkus, Hibernate, Gradle, Maven, Swagger, OpenAPI, JUnit 5, Liquibase, PostgreSQL, SQL, SQLite, ChromaDB, ClickHouse, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ, Docker, Kubernetes, Vault, Nginx, Linux, GitLab CI, GitHub Actions, Prometheus, Grafana, YAML, JSON, XML, Markdown, JavaScript, Tailwind, Vite, React, HTML, CSS, Paper, Folia, Purpur, Leaf, Minestom, Sponge, Velocity, Fabric, NeoForge, Quilt" align="top" /></picture></a><a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-languages-dark.svg" /><img src="cards/house-languages-light.svg" alt="Languages, all time: 2,301h across 62 languages. Java 1,767h (77%), SQL 134h (6%), YAML 113h (5%), XML 36h (2%), Markdown 36h (2%), Groovy 31h (1%)" align="top" /></picture></a><a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-editors-dark.svg" /><img src="cards/house-editors-light.svg" alt="Editors &amp; tools, all time: 2,634h in 9 tools. IntelliJ IDEA 2,113h (80%), Claude Code 362h (14%), Warp 102h (4%), GoLand 23h (&lt;1%), DataGrip 17h (&lt;1%), CLion 10h (&lt;1%)" align="top" /></picture></a><a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-tv-dark.svg" /><img src="cards/house-tv-light.svg" alt="AI coding this week: 71% of changed lines are by AI (AI 14.1K, me 5.8K), 54h coded: Wed 2.2h, Thu 6.6h, Fri 9.1h, Sat 9.7h, Sun 13.2h, Mon 12.2h, Tue 0.7h. My stack after 2026: Claude, OpenAI, Gemini, DeepSeek, Grok, Qwen, Kimi, Ollama, LangChain, Warp, 1C" align="top" /></picture></a><a href="https://music.yandex.ru/users/itsfunkylegend/playlists/1002"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-music-dark.svg" /><img src="cards/house-music-light.svg" alt="Stood the test of time: Bleed — Cynical; Cryptospital — Death's Hourglass; chrome.fm — Daystar; VIOLENT VIRA — I Don't Care; VIOLENT VIRA — Saccharine" align="top" /></picture></a><a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-hall-dark.svg" /><img src="cards/house-hall-light.svg" alt="AI models, all time: 201.4K lines written with AI. Opus 86.7K (43%), Claude 56.2K (28%), Sonnet 30.7K (15%), GPT 23.1K (11%), Fable 2.1K (1%), Gemini 1.6K (&lt;1%)" align="top" /></picture></a></p>
+
+<p align="center">
+  <a href="https://www.spigotmc.org/members/dverkask.1954357/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-kiosk-spigot-dark.svg" /><img src="cards/house-kiosk-spigot-light.svg" alt="Spigot" /></picture></a>
+  <a href="https://modrinth.com/user/DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-kiosk-modrinth-dark.svg" /><img src="cards/house-kiosk-modrinth-light.svg" alt="Modrinth" /></picture></a>
+  <a href="https://wakatime.com/@DverkaSK"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/house-kiosk-wakatime-dark.svg" /><img src="cards/house-kiosk-wakatime-light.svg" alt="WakaTime: 2,339 hrs" /></picture></a>
+</p>
+
+<p align="center"><sub>Smileys: Copyright © Aiwan. Kolobok Smiles · <a href="http://www.kolobok.us">kolobok.us</a></sub></p>
+-->
+
 <!--
 <details>
 <summary>Стартер пак</summary>

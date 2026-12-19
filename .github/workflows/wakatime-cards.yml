@@ -16,16 +16,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate cards
+      - name: Fetch WakaTime stats
         env:
           WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
         run: python scripts/wakatime_cards.py
-      - name: Render the playlist player
-        # Yandex Music blocks GitHub runners (HTTP 451): tracks come from cards/playlist.json,
-        # refreshed locally with `python scripts/yandex_playlist.py --sync`
+      - name: Draw the kolobok house
+        # every README card, from cards/wakatime.json and cards/playlist.json.
+        # Yandex Music blocks GitHub runners (HTTP 451): the playlist is refreshed locally
+        # with `python scripts/yandex_playlist.py --sync`
         run: |
-          pip install --quiet pillow
-          python scripts/yandex_playlist.py
+          pip install --quiet pillow numpy
+          python scripts/house/build.py
       - name: Collect Steam screenshots
         # Steam can hiccup; the album just keeps the previous JSON then
         continue-on-error: true
