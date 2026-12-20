@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-19T20:56:49Z",
+ "updated": "2026-12-20T03:56:21Z",
  "week": {
-  "ai_lines": 5219,
-  "human_lines": 755,
+  "ai_lines": 3535,
+  "human_lines": 780,
   "days": [
-   {
-    "date": "2026-12-13",
-    "seconds": 21635
-   },
    {
     "date": "2026-12-14",
     "seconds": 44010
@@ -30,18 +26,22 @@
    },
    {
     "date": "2026-12-19",
-    "seconds": 65691
+    "seconds": 66112
+   },
+   {
+    "date": "2026-12-20",
+    "seconds": 9578
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8479284,
-  "daily_average": 8565,
+  "total_seconds": 8486505,
+  "daily_average": 8564,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6367102
+    "seconds": 6367300
    },
    {
     "name": "SQL",
@@ -53,23 +53,23 @@
    },
    {
     "name": "Markdown",
-    "seconds": 135609
+    "seconds": 137261
    },
    {
     "name": "XML",
-    "seconds": 134451
+    "seconds": 134504
    },
    {
     "name": "Groovy",
-    "seconds": 111882
+    "seconds": 111899
    },
    {
     "name": "JSON",
-    "seconds": 110479
+    "seconds": 110490
    },
    {
     "name": "Python",
-    "seconds": 89282
+    "seconds": 90744
    },
    {
     "name": "Kotlin",
@@ -85,7 +85,7 @@
    },
    {
     "name": "HTML",
-    "seconds": 51858
+    "seconds": 51861
    },
    {
     "name": "TypeScript",
@@ -109,7 +109,7 @@
    },
    {
     "name": "Java Properties",
-    "seconds": 16490
+    "seconds": 16492
    },
    {
     "name": "Properties",
@@ -117,7 +117,7 @@
    },
    {
     "name": "Bash",
-    "seconds": 9254
+    "seconds": 9270
    },
    {
     "name": "CSS",
@@ -125,7 +125,7 @@
    },
    {
     "name": "PowerShell",
-    "seconds": 6855
+    "seconds": 7579
    },
    {
     "name": "Smali",
@@ -160,16 +160,16 @@
     "seconds": 1556
    },
    {
+    "name": "Git Config",
+    "seconds": 1416
+   },
+   {
     "name": "GLSL",
-    "seconds": 1260
+    "seconds": 1295
    },
    {
     "name": "Batchfile",
     "seconds": 1251
-   },
-   {
-    "name": "Git Config",
-    "seconds": 1245
    },
    {
     "name": "CLASS",
@@ -236,12 +236,12 @@
     "seconds": 311
    },
    {
-    "name": "VB.NET",
-    "seconds": 252
+    "name": "Lua",
+    "seconds": 296
    },
    {
-    "name": "Lua",
-    "seconds": 243
+    "name": "VB.NET",
+    "seconds": 252
    },
    {
     "name": "CSV",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1540946
+    "seconds": 1606407
    },
    {
     "name": "Warp",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 112673
+    "lines": 114141
    },
    {
     "name": "Claude",
@@ -353,7 +353,7 @@
    },
    {
     "name": "Fable",
-    "lines": 12827
+    "lines": 12953
    },
    {
     "name": "Gemini",
