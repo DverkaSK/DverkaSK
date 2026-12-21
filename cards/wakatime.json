@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T21:10:41Z",
+ "updated": "2026-12-21T04:24:08Z",
  "week": {
-  "ai_lines": 2194,
+  "ai_lines": 2277,
   "human_lines": 392,
   "days": [
    {
@@ -26,22 +26,22 @@
    },
    {
     "date": "2026-12-20",
-    "seconds": 13861
+    "seconds": 13865
    },
    {
     "date": "2026-12-21",
-    "seconds": 0
+    "seconds": 1474
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8486505,
-  "daily_average": 8564,
+  "total_seconds": 8489270,
+  "daily_average": 8558,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6367300
+    "seconds": 6367373
    },
    {
     "name": "SQL",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 137261
+    "seconds": 137392
    },
    {
     "name": "XML",
@@ -61,7 +61,7 @@
    },
    {
     "name": "Groovy",
-    "seconds": 111899
+    "seconds": 111926
    },
    {
     "name": "JSON",
@@ -69,7 +69,7 @@
    },
    {
     "name": "Python",
-    "seconds": 90744
+    "seconds": 92295
    },
    {
     "name": "Kotlin",
@@ -125,7 +125,7 @@
    },
    {
     "name": "PowerShell",
-    "seconds": 7579
+    "seconds": 7635
    },
    {
     "name": "Smali",
@@ -133,15 +133,15 @@
    },
    {
     "name": "Rust",
-    "seconds": 4646
+    "seconds": 5001
    },
    {
     "name": "TOML",
-    "seconds": 4598
+    "seconds": 4641
    },
    {
     "name": "C#",
-    "seconds": 4178
+    "seconds": 4181
    },
    {
     "name": "Nginx configuration file",
@@ -161,7 +161,7 @@
    },
    {
     "name": "Git Config",
-    "seconds": 1416
+    "seconds": 1425
    },
    {
     "name": "GLSL",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1606407
+    "seconds": 1620268
    },
    {
     "name": "Warp",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 114141
+    "lines": 114374
    },
    {
     "name": "Claude",
