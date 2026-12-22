@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-21T14:28:23Z",
+ "updated": "2026-12-22T00:08:13Z",
  "week": {
-  "ai_lines": 6695,
-  "human_lines": 393,
+  "ai_lines": 6638,
+  "human_lines": 390,
   "days": [
-   {
-    "date": "2026-12-15",
-    "seconds": 35866
-   },
    {
     "date": "2026-12-16",
     "seconds": 3782
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-21",
-    "seconds": 13028
+    "seconds": 20153
+   },
+   {
+    "date": "2026-12-22",
+    "seconds": 2190
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8489270,
-  "daily_average": 8558,
+  "total_seconds": 8492763,
+  "daily_average": 8553,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -53,7 +53,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 137392
+    "seconds": 138097
    },
    {
     "name": "XML",
@@ -65,11 +65,11 @@
    },
    {
     "name": "JSON",
-    "seconds": 110490
+    "seconds": 110498
    },
    {
     "name": "Python",
-    "seconds": 92295
+    "seconds": 92477
    },
    {
     "name": "Kotlin",
@@ -85,7 +85,7 @@
    },
    {
     "name": "HTML",
-    "seconds": 51861
+    "seconds": 51993
    },
    {
     "name": "TypeScript",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 25242
+    "seconds": 25599
    },
    {
     "name": "Docker",
@@ -121,11 +121,11 @@
    },
    {
     "name": "CSS",
-    "seconds": 8016
+    "seconds": 8121
    },
    {
     "name": "PowerShell",
-    "seconds": 7635
+    "seconds": 7719
    },
    {
     "name": "Smali",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1620268
+    "seconds": 1640422
    },
    {
     "name": "Warp",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 114374
+    "lines": 118886
    },
    {
     "name": "Claude",
