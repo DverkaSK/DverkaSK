@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-23T13:14:15Z",
+ "updated": "2026-12-23T22:38:19Z",
  "week": {
-  "ai_lines": 8263,
-  "human_lines": 390,
+  "ai_lines": 8347,
+  "human_lines": 386,
   "days": [
-   {
-    "date": "2026-12-17",
-    "seconds": 14668
-   },
    {
     "date": "2026-12-18",
     "seconds": 0
@@ -30,13 +26,17 @@
    },
    {
     "date": "2026-12-23",
-    "seconds": 10749
+    "seconds": 17092
+   },
+   {
+    "date": "2026-12-24",
+    "seconds": 0
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8495008,
-  "daily_average": 8546,
+  "total_seconds": 8499092,
+  "daily_average": 8542,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
@@ -53,7 +53,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 139764
+    "seconds": 141704
    },
    {
     "name": "XML",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 25599
+    "seconds": 25604
    },
    {
     "name": "Docker",
@@ -125,19 +125,19 @@
    },
    {
     "name": "PowerShell",
-    "seconds": 7719
+    "seconds": 8034
+   },
+   {
+    "name": "Rust",
+    "seconds": 6165
    },
    {
     "name": "Smali",
     "seconds": 5126
    },
    {
-    "name": "Rust",
-    "seconds": 5001
-   },
-   {
     "name": "TOML",
-    "seconds": 4641
+    "seconds": 4652
    },
    {
     "name": "C#",
@@ -156,12 +156,12 @@
     "seconds": 1895
    },
    {
-    "name": "Assembly",
-    "seconds": 1556
+    "name": "Git Config",
+    "seconds": 1571
    },
    {
-    "name": "Git Config",
-    "seconds": 1425
+    "name": "Assembly",
+    "seconds": 1556
    },
    {
     "name": "GLSL",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1649413
+    "seconds": 1666492
    },
    {
     "name": "Warp",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 119821
+    "lines": 120894
    },
    {
     "name": "Claude",
