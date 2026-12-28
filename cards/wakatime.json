@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T21:56:04Z",
+ "updated": "2026-12-28T05:06:10Z",
  "week": {
   "ai_lines": 6764,
-  "human_lines": 151665,
+  "human_lines": 194783,
   "days": [
    {
     "date": "2026-12-22",
@@ -30,18 +30,18 @@
    },
    {
     "date": "2026-12-28",
-    "seconds": 0
+    "seconds": 15426
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8539302,
-  "daily_average": 8556,
+  "total_seconds": 8554143,
+  "daily_average": 8563,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6367698
+    "seconds": 6367825
    },
    {
     "name": "SQL",
@@ -49,15 +49,15 @@
    },
    {
     "name": "YAML",
-    "seconds": 406426
+    "seconds": 406440
    },
    {
     "name": "Markdown",
-    "seconds": 141778
+    "seconds": 142095
    },
    {
     "name": "XML",
-    "seconds": 134957
+    "seconds": 135150
    },
    {
     "name": "Groovy",
@@ -65,11 +65,11 @@
    },
    {
     "name": "JSON",
-    "seconds": 111545
+    "seconds": 111550
    },
    {
     "name": "Python",
-    "seconds": 94238
+    "seconds": 94381
    },
    {
     "name": "Kotlin",
@@ -303,7 +303,7 @@
    },
    {
     "name": "Claude Code",
-    "seconds": 1769060
+    "seconds": 1806576
    },
    {
     "name": "Warp",
@@ -337,7 +337,7 @@
   "models": [
    {
     "name": "Opus",
-    "lines": 124653
+    "lines": 125634
    },
    {
     "name": "Claude",
