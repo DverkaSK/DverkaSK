@@ -1,13 +1,9 @@
 {
- "updated": "2026-12-31T13:58:48Z",
+ "updated": "2026-12-31T23:14:00Z",
  "week": {
-  "ai_lines": 4414,
-  "human_lines": 171931,
+  "ai_lines": 4603,
+  "human_lines": 140890,
   "days": [
-   {
-    "date": "2026-12-25",
-    "seconds": 16609
-   },
    {
     "date": "2026-12-26",
     "seconds": 43063
@@ -18,30 +14,34 @@
    },
    {
     "date": "2026-12-28",
-    "seconds": 25595
+    "seconds": 29286
    },
    {
     "date": "2026-12-29",
-    "seconds": 0
+    "seconds": 397
    },
    {
     "date": "2026-12-30",
-    "seconds": 0
+    "seconds": 5989
    },
    {
     "date": "2026-12-31",
+    "seconds": 5633
+   },
+   {
+    "date": "2027-01-01",
     "seconds": 0
    }
   ]
  },
  "all_time": {
-  "total_seconds": 8563493,
-  "daily_average": 8563,
+  "total_seconds": 8568584,
+  "daily_average": 8560,
   "start": "2023-01-01T21:00:00Z",
   "languages": [
    {
     "name": "Java",
-    "seconds": 6367825
+    "seconds": 6368212
    },
    {
     "name": "SQL",
@@ -53,7 +53,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 142274
+    "seconds": 142961
    },
    {
     "name": "XML",
@@ -85,7 +85,7 @@
    },
    {
     "name": "HTML",
-    "seconds": 51993
+    "seconds": 52889
    },
    {
     "name": "TypeScript",
@@ -101,7 +101,7 @@
    },
    {
     "name": "JavaScript",
-    "seconds": 25609
+    "seconds": 27916
    },
    {
     "name": "Docker",
@@ -120,12 +120,12 @@
     "seconds": 9270
    },
    {
-    "name": "CSS",
-    "seconds": 8121
+    "name": "PowerShell",
+    "seconds": 8292
    },
    {
-    "name": "PowerShell",
-    "seconds": 8034
+    "name": "CSS",
+    "seconds": 8121
    },
    {
     "name": "Rust",
@@ -136,12 +136,12 @@
     "seconds": 5126
    },
    {
-    "name": "TOML",
-    "seconds": 4652
+    "name": "C#",
+    "seconds": 4737
    },
    {
-    "name": "C#",
-    "seconds": 4181
+    "name": "TOML",
+    "seconds": 4652
    },
    {
     "name": "Nginx configuration file",
@@ -349,7 +349,7 @@
    },
    {
     "name": "GPT",
-    "lines": 23061
+    "lines": 23264
    },
    {
     "name": "Fable",
